@@ -1,0 +1,4 @@
+This is the current workflow for enabling Google Authentication locally, which will in turn enable other Google services that M. Nation offers, such as Google Drive back-up.
+
+From what we understand so far, Google services uses SHA-256, which is unique to each computer, to ensure that only selected computers can use the enabled Google Cloud APIs. This means that if you created a binding between your computer and the Google APIs, only your computer will be able to use the APIs you enabled on Google Cloud Console. The Google Play Console contains a specific SHA-256 that we use for the release build. This ensures that any M. Nation downloaded from the Google Play Store will be allowed to use the Google APIs served by the official The Period Purse Google Play Console account. For development purposes, because of the lack of an official Blueprint Google Cloud Console account, the procedure is to create your own.
+
