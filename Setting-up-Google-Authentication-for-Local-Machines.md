@@ -1,1 +1,0 @@
-Setting up Google Authentication for Local Machines
