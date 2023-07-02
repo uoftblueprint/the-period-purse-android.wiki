@@ -12,6 +12,12 @@ To set up Google Authentication:
 <img width="763" alt="Screenshot 2023-06-11 at 3 05 46 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/01baf092-dae8-4d9b-9f55-566e6d132e1c">
 <img width="763" alt="Screenshot 2023-06-11 at 3 06 36 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/aa8b3d85-024e-4ecb-a373-0d43456763bc">
 <img width="1471" alt="Screenshot 2023-06-11 at 3 07 08 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/954fd23c-431e-4bc4-b089-fa8c9747c0dc">
+
+Configure OAuth consent screen:
+<img width="1509" alt="Screenshot 2023-07-02 at 4 51 14 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/40429d2f-7888-4ade-af3d-bf0386d38ee4">
+In scopes, add the following two
+<img width="1509" alt="Screenshot 2023-07-02 at 4 52 38 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/304e39ad-4acc-40d3-b49d-6fca15981dd5">
+
 4. Go over to Firebase and add a new project. The project you created in Google Cloud Console should appear. Select that
 5. Continue with "Pay as you go". Any number of requests < 20,000 should not be charged. Complete the rest of the set up
 
@@ -31,7 +37,5 @@ To set up Google Authentication:
 <img width="1509" alt="Screenshot 2023-06-11 at 3 19 31 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/ba033ebc-fe76-462d-bdb0-d00b10347694">
 11. Now download google-services.json and place it inside `tpp/app`. Restart the app, and Google Authentication should work locally.
 <img width="963" alt="Screenshot 2023-06-11 at 3 21 14 PM" src="https://github.com/uoftblueprint/the-period-purse-2023/assets/75044178/741511bf-de3e-407f-9621-88586f6711d3">
-
-
 
 
